@@ -1,0 +1,250 @@
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:'Poppins',sans-serif;
+}
+
+body{
+background:#f5f5f5;
+}
+
+/* NAVBAR */
+
+.top-nav{
+display:flex;
+justify-content:space-between;
+align-items:center;
+padding:20px 60px;
+}
+
+.logo{
+font-size:28px;
+font-weight:700;
+color:#e53935;
+}
+
+.nav-links a{
+margin-left:30px;
+text-decoration:none;
+color:#333;
+font-weight:500;
+}
+
+.nav-links a:hover{
+color:#e53935;
+}
+
+/* LAYOUT */
+
+.container{
+display:flex;
+min-height:90vh;
+}
+
+/* LOGIN PANEL */
+
+.login-panel{
+width:40%;
+background:#efefef;
+padding:60px;
+}
+
+.login-panel h1{
+margin-bottom:30px;
+font-size:32px;
+}
+
+form input{
+width:100%;
+padding:15px;
+margin-bottom:20px;
+border-radius:6px;
+border:none;
+background:#ddd;
+font-size:16px;
+}
+
+.password-wrapper{
+position:relative;
+}
+
+.toggle{
+position:absolute;
+right:15px;
+top:14px;
+cursor:pointer;
+}
+
+/* LOGIN BUTTON */
+
+.login-btn{
+width:100%;
+padding:15px;
+background:#d9a3a3;
+border:none;
+border-radius:6px;
+color:white;
+font-weight:600;
+font-size:16px;
+cursor:pointer;
+}
+
+.login-btn:hover{
+background:#c62828;
+}
+
+/* ERROR MESSAGE */
+
+.error-message{
+display:none;
+color:#c62828;
+background:#ffe5e5;
+padding:10px;
+border-radius:6px;
+margin-bottom:15px;
+font-size:14px;
+text-align:center;
+}
+
+/* SHAKE */
+
+@keyframes shake{
+0%{transform:translateX(0);}
+20%{transform:translateX(-8px);}
+40%{transform:translateX(8px);}
+60%{transform:translateX(-8px);}
+80%{transform:translateX(8px);}
+100%{transform:translateX(0);}
+}
+
+.shake{
+animation:shake .4s ease;
+}
+
+.forgot{
+margin-top:15px;
+font-size:14px;
+}
+
+.forgot a{
+color:teal;
+text-decoration:none;
+}
+
+.divider{
+text-align:center;
+margin:30px 0;
+color:#888;
+}
+
+.register-btn{
+    display:inline-block;
+    padding:12px 25px;
+    background:#d32f2f;
+    color:white;
+    text-decoration:none;
+    border-radius:5px;
+    font-weight:600;
+}
+
+.register-btn:hover{
+background:#333;
+color:white;
+}
+
+.extra-links{
+margin-top:25px;
+font-size:14px;
+}
+
+.footer-text{
+font-size:12px;
+color:#666;
+margin-top:40px;
+}
+
+/* ILLUSTRATION */
+
+.illustration{
+width:60%;
+display:flex;
+justify-content:center;
+align-items:center;
+}
+
+.illustration img{
+width:50%;
+}
+
+/* POPUP */
+
+.popup-overlay{
+position:fixed;
+top:0;
+left:0;
+width:100%;
+height:100%;
+background:rgba(0,0,0,0.35);
+display:none;
+justify-content:center;
+align-items:center;
+z-index:999;
+}
+
+.popup-box{
+background:white;
+width:420px;
+padding:35px;
+border-radius:8px;
+text-align:center;
+}
+
+.popup-box h2{
+margin-bottom:15px;
+}
+
+.popup-box p{
+font-size:14px;
+color:#555;
+margin-bottom:20px;
+}
+
+.popup-image img{
+width:120px;
+margin-bottom:20px;
+}
+
+.popup-btn{
+width:100%;
+padding:14px;
+border:none;
+background:#d32f2f;
+color:white;
+font-weight:600;
+border-radius:5px;
+cursor:pointer;
+}
+
+.popup-btn:hover{
+background:#b71c1c;
+}
+
+/* RESPONSIVE */
+
+@media(max-width:900px){
+
+.container{
+flex-direction:column;
+}
+
+.login-panel,
+.illustration{
+width:100%;
+}
+
+.login-panel{
+padding:40px;
+}
+
+}
